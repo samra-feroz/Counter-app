@@ -1,2 +1,2 @@
 # Counter-app
-Resposive Counter app..❤
+Responsive Counter app..❤
