@@ -1,0 +1,83 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(to left, rgb(105, 69, 66), rgb(249, 182, 205),rgb(124, 87, 124));
+}
+.containor{
+    background-color:rgba(222, 93, 179, 0.639);
+     color: rgb(245, 240, 240);
+    width: 400px;
+   font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+   height: 400px;
+    padding: 40px;
+     position: relative;
+    top: 170px;
+    right: 210px;
+     border-radius: 50%;
+    box-shadow: 20px 40px 20px rgb(74, 76, 76);
+    border-left: 5px rgb(119, 18, 119) solid;
+    border-bottom: 5px rgb(119, 18, 119) solid;
+    transition: 0.3s;
+}
+.containor:hover{
+    box-shadow: 0px 20px 40px rgb(204, 163, 204);
+    
+}
+#counter{
+
+    background-color: gray;
+    border-radius: 20px;
+    margin-top: 70px;
+    width: 330px;
+    height: 60px;
+    padding-top: 10px;
+   transition: 0.3s;
+}
+#head{
+    font-size:70px;
+    color:rgb(147, 49, 132);
+    font-weight: bold;
+    position: relative;
+    left: 260px;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    text-shadow: 10px 10px 7px rgb(117, 112, 112);
+}
+#plus{
+    background-color:rgb(227, 246, 159) ;
+    padding:10px 17px 10px 16px;
+    font-size: 40px;
+    transition: 0.3s;
+}
+#minus{
+    background-color: rgb(250, 148, 148);
+    padding:10px 20px 10px 20px;
+    font-size: 40px;
+    transition: 0.3s;
+}
+#reset{
+    font-size: 45px;
+    padding:10px 20px 10px 20px;
+    background-color: rgb(199, 247, 248);
+    transition: 0.3s;
+}
+#plus:hover{
+    background-color:rgb(134, 83, 139);
+    box-shadow:7px 7px 20px rgb(246, 244, 242);
+}
+#minus:hover{
+    background-color:rgb(134, 83, 139);
+    box-shadow:7px 7px 20px rgb(239, 238, 237);
+}
+#reset:hover{
+    background-color:rgb(134, 83, 139);
+    box-shadow:7px 7px 20px rgb(234, 232, 230);
+}
+
+.btns{
+
+    position: relative;    
+   left:55px;
+    top:45px;
+
+}
